@@ -1,0 +1,119 @@
+.container{
+     /* background-color: rgb(251, 248, 244); */
+    position: relative;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: white;
+}
+.box1{
+    background: url(civil/0\ \(24\).jpg);
+    width: 100%;
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+    
+}
+.box2 a:hover{
+    color:rgb(25, 49, 231) ;
+    font-size: 20px;
+
+}
+.box2{
+     background: rgba(10, 10, 10, 0.9);
+    position: absolute;
+    width: 100%;height: 50px;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content:space-around;
+    align-items: center; 
+
+}
+.box02 a{
+      text-decoration: none;  
+    margin: 20px;
+     color: rgb(243, 240, 240);
+}
+.box3{
+    position:absolute;
+    top: 250px;
+    left: 130px;
+    width: 600px;
+    height: 10px;
+    color: white;
+}
+.box4{
+    width: 100%;
+    height: 150px;
+    justify-content:center;
+    display: flex;
+    padding: 30px;
+    gap: 7rem;
+    text-align: center;
+    color: black;
+    background-color: aliceblue;
+}
+.l{
+    width: 50px;height: 50px;
+    border-radius: 50%;
+}
+.box5{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    color: black;
+     gap: 170px;
+     background-color: rgb(219, 232, 243);
+    padding: 20px;         
+}
+.pp{
+    background-color: rgb(8, 57, 86);
+    color: white;
+    border-radius: 2px;
+    border: 3px solid  rgb(8, 57, 86);
+}
+.box9
+{
+    background-color: aliceblue;
+    color: black;
+    width: 100%;
+    height: 40px;
+    text-align: center;
+}
+.box6{
+  
+    justify-content: center;
+    display: flex;
+    
+    text-align: center;
+    background-color: aliceblue;
+   
+    height: 120px;
+    padding: 30px;color: black;
+    gap: 86px;
+
+}
+.box11{
+    color:black;
+    display: flex;
+    gap: 500px;
+
+}
+
+.box000{
+    width: 400px;height: 25px;
+    border: 1px solid black;
+}
+.box001{
+     width:400px;height: 25px;
+    border: 1px solid black;
+}
+.box002{
+     width: 400px;height: 40px;
+    border: 1px solid black;
+}
+
+@media screen and (min-width:426px){
+    .container{
+        flex-direction: row ;
+    }
+}
